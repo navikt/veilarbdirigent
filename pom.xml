@@ -7,7 +7,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.2.0</version>
+        <version>4.2.1</version>
         <relativePath/>
     </parent>
 
@@ -187,11 +187,11 @@
         <!-- LOGGING -->
         <janino.version>3.1.12</janino.version>
         <shedlock.version>7.12.0</shedlock.version>
-        <wiremock.version>3.13.2</wiremock.version>
+        <wiremock.version>3.13.3</wiremock.version>
         <commons-io.version>2.22.0</commons-io.version>
         <commons-lang.version>3.22.0</commons-lang.version>
         <okhttp.version>5.5.1</okhttp.version>
-        <jackson.version>3.3.0</jackson.version>
+        <jackson.version>3.3.1</jackson.version>
     </properties>
 
 
